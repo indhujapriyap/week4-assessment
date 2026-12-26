@@ -1,0 +1,5 @@
+Classify this support ticket as Billing, Technical or Account.
+Also give the priority as High, Medium or Low.
+Reply in one short line.
+
+Ticket: {ticket}

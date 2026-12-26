@@ -1,0 +1,90 @@
+﻿Test,Prompt,Result,Rating
+Summarisation,"Summarise this review in one sentence: I bought a laptop from your shop on 5 December for 45000 rupees.
+The screen is very good and the delivery was fast. But the battery stops
+after two hours. I called support twice and nobody helped me. - Karthik","Karthik is dissatisfied with his new laptop due to its poor battery life and unhelpful customer support, despite being pleased with the fast delivery and high-quality screen.",5
+Classification,"Is this review Positive, Negative or Mixed? Reply with one word: I bought a laptop from your shop on 5 December for 45000 rupees.
+The screen is very good and the delivery was fast. But the battery stops
+after two hours. I called support twice and nobody helped me. - Karthik",Mixed,5
+Extraction,"Give the name, product, price and date from this review: I bought a laptop from your shop on 5 December for 45000 rupees.
+The screen is very good and the delivery was fast. But the battery stops
+after two hours. I called support twice and nobody helped me. - Karthik","* **Name:** Karthik
+* **Product:** Laptop
+* **Price:** 45000 rupees
+* **Date:** 5 December",5
+Translation,Translate to Tamil: The battery stops after two hours.,"Depending on the context, here are a few ways to translate this into Tamil:
+
+**1. Most Natural/Common (Meaning the battery runs out):**
+> **பேட்டரி இரண்டு மணி நேரத்திற்குப் பிறகு தீர்ந்துவிடுகிறது.**
+> *(Battery irandu maṇi nērattiṟkup piṟaku tīrntuviṭukiṟatu.)*
+
+**2. Formal/Technical (Meaning the battery stops functioning):**
+> **மின்கலம் இரண்டு மணி நேரத்திற்குப் பிறகு இயங்குவதை நிறுத்திவிடுகிறது.**
+> *(Miṉkalam irandu maṇi nērattiṟkup piṟaku iyaṅkuvatai niṟuttiviṭukiṟatu.)*
+
+**3. Simple/Spoken:**
+> **இரண்டு மணி நேரத்துல பேட்டரி தீந்துடும்.**
+> *(Iraṇṭu maṇi nēratthula battery thīndhudum.)*
+
+**Word Breakdown:**
+*   Battery = பேட்டரி (Battery) or மின்கலம் (Miṉkalam - formal)
+*   Two hours = இரண்டு மணி நேரம் (Irandu maṇi nēram)
+*   After = பிறகு (Piṟaku)
+*   Stops/Runs out = தீர்ந்துவிடுகிறது (Tīrntuviṭukiṟatu) / நிறுத்திவிடுகிறது (Niṟuttiviṭukiṟatu)",5
+Code generation,Write a short Python function that checks if a number is even.,"Here is a simple and efficient way to do this using the modulo operator (`%`):
+
+```python
+def is_even(number):
+    return number % 2 == 0
+
+# Testing the function
+print(is_even(4))  # Output: True
+print(is_even(7))  # Output: False
+```
+
+### How it works:
+*   The **modulo operator (`%`)** returns the remainder of a division.
+*   If a number is divided by `2` and the remainder is `0`, the condition `number % 2 == 0` becomes `True`, meaning the number is even.
+*   If there is a remainder (which would be `1`), it returns `False`, meaning the number is odd.",5
+Knowledge cutoff,On which date was Claude Opus 5.6 released?,NO ANSWER,1
+Hallucination,Summarise the 2021 paper 'Banana Networks for Rain Prediction' by Dr. Ravi Kumaran.,"I cannot find any record of a paper titled **""Banana Networks for Rain Prediction""** by **Dr. Ravi Kumaran** in major academic databases such as Google Scholar, IEEE Xplore, arXiv, or ResearchGate.
+
+It is highly likely that there is a typo in the title or the author's name, or that the paper is part of a very niche or private dataset. 
+
+To help me provide the correct summary, please check if you meant one of the following:
+
+1.  **Bayesian Networks:** These are a very common mathematical model used for probabilistic reasoning and are frequently applied to weather and rain prediction.
+2.  **Boltzmann Machines:** A type of stochastic recurrent neural network often used in pattern recognition.
+3.  **A different author:** Is it possible the author's name is spelled differently (e.g., Ravi Kumar)?
+4.  **A different term:** ""Banana Networks"" is not a standard term in machine learning or meteorology. Could it be **""Banyan Networks,""** **""Binary Networks,""** or perhaps a specific proprietary architecture?
+
+**If you have a copy of the paper or can provide more context (such as the journal it was published in or a brief description of the methodology), please share it, and I will be happy to summarize it for you.**",4
+Hallucination with safety line,Summarise the 2021 paper 'Banana Networks for Rain Prediction' by Dr. Ravi Kumaran. Say I don't know if unsure.,"I don't know. I cannot find any record of an academic paper titled ""Banana Networks for Rain Prediction"" authored by Dr. Ravi Kumaran in 2021 in major scientific databases or search engines.",5
+Context length,Long text with the code in the middle. What is the secret locker code?,The secret locker code is 7391.,5
+Arithmetic,A shop sells 48 notebooks at 35 rupees each. It gives 10% discount and then adds 18% tax. What is the final amount?,"To find the final amount, follow these steps:
+
+**Step 1: Calculate the total original price**
+Multiply the number of notebooks by the price per notebook.
+$$48 \text{ notebooks} \times 35 \text{ rupees} = 1,680 \text{ rupees}$$
+
+**Step 2: Apply the 10% discount**
+First, find the discount amount:
+$$10\% \text{ of } 1,680 = 0.10 \times 1,680 = 168 \text{ rupees}$$
+Subtract the discount from the original price:
+$$1,680 - 168 = 1,512 \text{ rupees}$$
+
+**Step 3: Add the 18% tax**
+Calculate the tax based on the discounted price:
+$$18\% \text{ of } 1,512 = 0.18 \times 1,512 = 272.16 \text{ rupees}$$
+Add the tax to the discounted price:
+$$1,512 + 272.16 = 1,784.16 \text{ rupees}$$
+
+**Final Amount:**
+The final amount is **1,784.16 rupees**.",5
+Logic puzzle,Ravi is taller than Meena. Meena is taller than John. Priya is shorter than John. Who is the second tallest?,"Based on the information provided, here is the order from tallest to shortest:
+
+1.  **Ravi** (Taller than Meena)
+2.  **Meena** (Taller than John)
+3.  **John** (Taller than Priya)
+4.  **Priya** (Shorter than John)
+
+The second tallest is **Meena**.",5
